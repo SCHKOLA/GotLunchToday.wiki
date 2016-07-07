@@ -56,7 +56,7 @@ Barcode Scanner PlayStore: [https://play.google.com/store/apps/details?id=com.go
 1. Das Essenkarten Muster mit OpenOffice Writer öffnen
 2. Die gewünschten Namen einfügen
 3. Die dazugehörigen XBA Nummern von der Essensliste eintragen
-4. Auf http://goqr.me/de/ gehen und für jede XBA nummer ein QRCodeerstellen
+4. Auf http://goqr.me/de/ gehen und für jede XBA nummer ein QR Code erstellen
 5. QR Codes im Dokument einfügen --> Größe: 2,72cm x 2,72cm
 6. Dokument Speichern und Drucken
 7. Die einzelnen Karten ausschneiden
