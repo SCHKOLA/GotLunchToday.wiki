@@ -1,19 +1,35 @@
 # Anpassung für ein anderes Gerät
 
-Wenn die Software auf ein neues Gerät angespasst werden soll ist die Verwendung der Software Android Studio von Google unumgänglich.
+## Was braucht man
 
-Anschließend muss der Mount Point von USB-Sticks gefunden werden.
+* Die Software ES Datei Explorer auf dem Handy
+* Die Software Android Studio auf einen Computer
+* Ein USB-Kabel um den Computer mit dem Handy zu verbinden
+* Eine Kopie des Git Repositorys (dieses hier) entweder als zip oder mit git geklont
+* Die APK oder das Git Repository vom BarcodeScanner
 
-Beispiel: /mnt/usb oder /storage/usbdisk ...
+## Einstellungen am Handy
 
-Um den Mount Point zu finden eignet sich die Software "ES Datei Explorer".
+* Aktivieren der Entwickleroptionen (7mal auf die Buildnummer klicken(Menü Info))
+* Aktivieren von USB-Debugging (Im Menü Entwickleroptionen)
+* Zulassen das Apps aus Unbekannten Quellen installiert werden können (Im Menü Sicherheit)
 
-Der Mount Point muss dann in der Datei [_CSVCopy.java_](https://github.com/LauncherGroup/GotLunchToday/blob/master/app/src/main/java/de/schkola/kitchenscanner/task/CSVCopy.java) in Zeile 33 geändert werden.
+## Schritt für Schritt Anleitung
 
-Anschließend kann über Run bzw. Debug die App auf das Smartphone gespeichert werden.
+1. Installiere Android Studio sowie das Android SDK
+2. Installiere den USB-Debugging Treiber des Herstellers, wenn das Handy in Android Studio nach allen Einstellungen (siehe oben (Einstellungen am Handy)) nicht erkannt wird.
+3. Importiere das Projekt in Android Studio
+4. Installiere die App BarcodeScanner
+5. Klicke auf Debug oder Run (Käfer- oder Play-Button)
+6. Die App sollte sich nun auf den Handy geöffnet haben (Warte ab bis alle Aufgaben aufgeführt wurden (Unterer Bildschirmrand))
+7. Öffne in der Dateiansicht an linken Rand die _app_ -> _java_ -> _de.schkola.kitchenscanner_ -> _task_ -> _CSVCopy_
+8. Zeige mit einem Rechtsklick auf den linken Rand des Bearbeitungsfensters die Zeilennummern an.
+9. Finde mit _ES Datei Explorer_ heraus wo USB-Sticks ein gehangen werden (gemountet) (Beispiel: /mnt/usb oder /storage/usbdisk)
+10. Ändere den Mountpoint in **Zeile 36**
+11. Starte die App anschließend über das Menü _Run_ -> _Clean and Rerun_
+12. Fertig alles sollte jetzt funktionieren
 
-Bevor das Gerät beim Debugging erkannt wird muss USB-Debugging im Telefon aktiviert werden.
-Anleitungen findet man viele im Internet.
+## Software
 
 Android Studio: [https://developer.android.com/studio/index.html](https://developer.android.com/studio/index.html)
 
