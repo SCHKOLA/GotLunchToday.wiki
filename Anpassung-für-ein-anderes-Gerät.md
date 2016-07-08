@@ -33,6 +33,8 @@ Android Studio: [https://developer.android.com/studio/index.html](https://develo
 
 ES Datei Explorer: [https://play.google.com/store/apps/details?id=com.estrongs.android.pop&hl=de](https://play.google.com/store/apps/details?id=com.estrongs.android.pop&hl=de)
 
+ES Datei Explorer APK: [http://www.estrongs.com/?lang=en](http://www.estrongs.com/?lang=en)
+
 Barcode Scanner APK: [https://github.com/zxing/zxing/releases](https://github.com/zxing/zxing/releases)
 
 Barcode Scanner PlayStore: [https://play.google.com/store/apps/details?id=com.google.zxing.client.android](https://play.google.com/store/apps/details?id=com.google.zxing.client.android)
