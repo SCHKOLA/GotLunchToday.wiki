@@ -1,5 +1,3 @@
-# Anpassung für ein anderes Gerät
-
 ## Was braucht man
 
 * Die Software ES Datei Explorer auf dem Handy
