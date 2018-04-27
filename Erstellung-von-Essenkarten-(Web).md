@@ -1,7 +1,7 @@
 ## Was man braucht
 
 * Zugang (zu LunchCardCreator)
-* (Internetanschluss)
+* Internetzugang
 * Drucker
 * Papierschneidemaschine 
 * Laminiergerät
@@ -14,7 +14,6 @@
 4. Die angezeigte PDF-Datei drucken oder speichern(zum späteren drucken)
 5. Die einzelnen Karten ausschneiden
 6. Laminieren und fertig zuschneiden
-7. Fertig!
 
 ## Link zum LunchCardCreator:
 Ist bei Christian Zimmer zu erfragen
