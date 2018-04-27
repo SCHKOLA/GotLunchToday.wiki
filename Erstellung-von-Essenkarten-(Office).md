@@ -1,3 +1,5 @@
+# VERALTET (Nicht nutzen!)
+
 ## Was man braucht
 
 * OpenOffice Writer
