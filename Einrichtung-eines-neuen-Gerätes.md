@@ -1,6 +1,26 @@
+# APK Installation
+
 ## Was braucht man
 
-* Die Software ES Datei Explorer auf dem Handy
+* Einen Datei Explorer auf dem Handy
+* Die aktuellste APK-Datei von [hier](https://github.com/LauncherGroup/GotLunchToday/releases)
+* Ein USB-Kabel um den Computer mit dem Handy zu verbinden oder einen USB-Stick
+
+## Einstellungen am Handy
+
+* Zulassen das Apps aus Unbekannten Quellen installiert werden können (Im Menü Sicherheit)
+
+## Schritt für Schritt Anleitung
+
+1. Übertrage die APK-Datei mit Hilfe des USB-Kabel oder des USB-Sticks auf das Handy
+2. Öffne den Datei Explorer und suche die APK-Datei
+3. Installiere die APK mit einem Klick
+4. Fertig alles sollte jetzt funktionieren
+
+# Android Studio
+
+## Was braucht man
+
 * Die Software Android Studio auf einen Computer
 * Ein USB-Kabel um den Computer mit dem Handy zu verbinden
 * Eine Kopie des Git Repositorys (dieses hier) entweder als zip oder mit git geklont
@@ -18,17 +38,8 @@
 3. Importiere das Projekt in Android Studio
 4. Klicke auf Debug oder Run (Käfer- oder Play-Button)
 5. Die App sollte sich nun auf den Handy geöffnet haben (Warte ab bis alle Aufgaben aufgeführt wurden (Unterer Bildschirmrand))
-6. Öffne in der Dateiansicht an linken Rand die _app_ > _java_ > _de.schkola.kitchenscanner_ > _task_ > _CSVCopy_
-7. Zeige mit einem Rechtsklick auf den linken Rand des Bearbeitungsfensters die Zeilennummern an.
-8. Finde mit _ES Datei Explorer_ heraus wo USB-Sticks ein gehangen werden (gemountet) (Beispiel: /mnt/usb oder /storage/usbdisk)
-9. Ändere den Mountpoint in **Zeile 61**
-10. Starte die App anschließend über das Menü _Run_ > _Clean and Rerun_
-11. Fertig alles sollte jetzt funktionieren
+6. Fertig alles sollte jetzt funktionieren
 
 ## Software
 
 Android Studio: [https://developer.android.com/studio/index.html](https://developer.android.com/studio/index.html)
-
-ES Datei Explorer: [https://play.google.com/store/apps/details?id=com.estrongs.android.pop&hl=de](https://play.google.com/store/apps/details?id=com.estrongs.android.pop&hl=de)
-
-ES Datei Explorer APK: [http://www.estrongs.com/?lang=en](http://www.estrongs.com/?lang=en)
